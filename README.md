@@ -1,2 +1,2 @@
-# School-Projects
-Catalog of all School Projects related to Technology
+# Personal-Projects
+Catalog of all Personal Projects related to Technology
